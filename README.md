@@ -1,16 +1,28 @@
-## Hi there 👋
+# Merhaba, ben İrem! 👋
 
-<!--
-**iremseever/iremseever** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aktüerya alanında kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+## 📊 İlgi Alanlarım
+- Veri Analizi
+- İstatistiksel Modelleme
+- Python ile Veri Bilimi
+- Makine Öğrenmesi
+- Risk Analizi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Kullandığım Teknolojiler
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Statsmodels
+
+## 🚀 Projelerim
+
+### 🌍 Küresel Sağlık Analizi
+Ülkelerin yaşam beklentisi ve sağlık harcamaları arasındaki ilişkinin incelendiği veri analizi projesi.
+
+[Projeyi İncele](https://github.com/iremseever/kuresel-saglik-analizi)
+
+## 🎯 Hedefim
+Aktüerya, veri bilimi ve istatistiksel analiz alanlarında kendimi geliştirerek uygulamalı projeler üretmek.
